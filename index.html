@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Hritik</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-light-gray text-black overflow-x-hidden">
+    
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="bg-gradient-orb"></div>
+        <div class="bg-gradient-orb"></div>
+        <div class="bg-gradient-orb"></div>
+        <div class="floating-dot"></div>
+        <div class="floating-dot"></div>
+        <div class="floating-dot"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 nav-enhanced border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="name-text animate-slide-in-left">HGINFO</div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link-enhanced text-sm font-medium">Home</a>
+                    <a href="#about" class="nav-link-enhanced text-sm font-medium">About</a>
+                    <a href="#projects" class="nav-link-enhanced text-sm font-medium">Projects</a>
+                    <a href="#contact" class="nav-link-enhanced text-sm font-medium">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen relative pt-20 hero-enhanced hero-interactive">
+        <div class="hero-glow"></div>
+        
+        <!-- Cursor Interactive Effects -->
+        <div class="cursor-glow"></div>
+        <div class="cursor-spotlight"></div>
+        
+        <!-- Floating accent shapes -->
+        <div class="floating-accent floating-circle parallax-element" style="top: 15%; left: 5%;"></div>
+        <div class="floating-accent floating-square parallax-slow" style="top: 25%; right: 8%;"></div>
+        <div class="floating-accent floating-triangle parallax-element" style="bottom: 30%; left: 12%;"></div>
+        
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start min-h-screen">
+                
+                <!-- Left Design Block -->
+                <div class="lg:col-span-5 relative fade-in animate-slide-in-left animate-delay-200">
+                    <div class="accent-yellow-enhanced rounded-lg p-8 relative overflow-hidden float-animation card-depth parallax-slow" style="height: 400px;">
+                        <div class="corner-line corner-line-top"></div>
+                        <div class="corner-line corner-line-left"></div>
+                        <div class="corner-line corner-line-bottom"></div>
+                        <div class="corner-line corner-line-right"></div>
+                        
+                        <div class="accent-square accent-pulse parallax-element" style="top: 40px; right: 40px;"></div>
+                        <div class="accent-square accent-square-yellow accent-float parallax-element" style="bottom: 40px; left: 40px;"></div>
+                        
+                        <div class="flex items-center justify-center h-full">
+                            <div class="text-center">
+                                <div class="text-2xl font-light mb-2" style="letter-spacing: 0.1em;">CREATIVE</div>
+                                <div class="text-4xl font-bold">DEVELOPER</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Content -->
+                <div class="lg:col-span-7 relative fade-in animate-slide-in-right animate-delay-300">
+                    <div class="text-right mb-10">
+                        <div class="name-text mb-2 text-reveal name-heading parallax-element">Hritik Gautam</div>
+                        <div class="role-text text-gray-600 text-reveal animate-delay-100">Creative Developer</div>
+                    </div>
+                    
+                    <!-- Image Placeholder -->
+                    <div class="mb-12 relative mx-auto lg:mr-0 lg:ml-auto">
+                        <div class="mt-6 flex justify-center">
+                            <div class="w-[420px] h-[440px] max-w-full rounded-[18px] overflow-hidden border border-black/10 shadow-lg relative image-hover-premium image-frame-premium animate-fade-in-scale animate-delay-400 card-depth parallax-slow">
+                                <img src="images/WhatsApp Image 2026-04-03 at 12.42.30 AM.jpeg" alt="Profile" class="w-full h-full object-cover block image-load-animation">
+                            </div>
+                        </div>
+                        <div class="accent-square accent-square-yellow accent-pulse parallax-element" style="top: -10px; right: -10px;"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Portfolio Text -->
+            <div class="absolute bottom-12 left-6 fade-in animate-slide-in-left animate-delay-500 parallax-element">
+                <h1 class="portfolio-text">Portfolio</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="fade-in">
+                    <h2 class="text-4xl font-bold mb-8 text-reveal">Who I Am</h2>
+                    <p class="text-lg leading-relaxed text-gray-700 mb-6 text-reveal animate-delay-200">
+                        I'm a 2nd-year Computer Science student passionate about building modern and impactful digital experiences. I work with technologies like C, Python, Java, and Kotlin, and continuously explore new tools and concepts to expand my skill set and understanding of development.
+                    </p>
+                    <p class="text-lg leading-relaxed text-gray-700 text-reveal animate-delay-400">
+                        Alongside my personal projects, I'm working on Evores — a platform focused on skill-based hiring, aiming to help people showcase their real abilities beyond traditional resumes. I enjoy turning ideas into real products and constantly improving by building solutions that solve real-world problems.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-light-gray">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h2 class="text-4xl font-bold mb-12">My Links -></h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    <!-- GitHub Card -->
+                    <a href="https://github.com/hritik-gautam362" target="_blank" class="group relative bg-white rounded-2xl border border-gray-200 shadow-xl hover:shadow-2xl transition-all duration-500 ease hover:-translate-y-2 overflow-hidden project-card-enhanced card-entrance card-glow card-depth btn-micro">
+                        <div class="absolute inset-0 bg-gradient-to-br from-gray-50 to-gray-100 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative p-10 text-center">
+                            <div class="w-20 h-20 mx-auto mb-6 github-enhanced rounded-2xl flex items-center justify-center social-icon-enhanced accent-pulse">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="white" class="relative z-10">
+                                    <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.164 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-4 text-gray-900 group-hover:text-gray-700 transition-colors">GitHub</h3>
+                            <p class="text-lg text-gray-600 leading-relaxed mb-6">Explore my code, projects, and development work.</p>
+                            <div class="inline-flex items-center text-gray-700 font-medium group-hover:text-gray-900 transition-colors btn-hover-premium">
+                                <span>View Profile</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ml-2 group-hover:translate-x-1 transition-transform">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                    
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/hritik-gautam/" target="_blank" class="group relative bg-white rounded-2xl border border-gray-200 shadow-xl hover:shadow-2xl transition-all duration-500 ease hover:-translate-y-2 overflow-hidden project-card-enhanced card-entrance animate-delay-200 card-glow card-depth btn-micro">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-50 to-blue-100 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative p-10 text-center">
+                            <div class="w-20 h-20 mx-auto mb-6 linkedin-enhanced rounded-2xl flex items-center justify-center social-icon-enhanced accent-pulse">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="white" class="relative z-10">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-4 text-gray-900 group-hover:text-blue-700 transition-colors">LinkedIn</h3>
+                            <p class="text-lg text-gray-600 leading-relaxed mb-6">Connect with me and view my professional profile.</p>
+                            <div class="inline-flex items-center text-blue-700 font-medium group-hover:text-blue-900 transition-colors btn-hover-premium">
+                                <span>Connect Now</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ml-2 group-hover:translate-x-1 transition-transform">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="fade-in">
+                    <h2 class="text-4xl font-bold mb-8 text-reveal">Get In Touch</h2>
+                    <p class="text-lg text-gray-600 mb-12 text-reveal animate-delay-200">
+                        Have a project in mind or want to collaborate? I'd love to hear from you!
+                    </p>
+                    
+                    <!-- Contact Form -->
+                    <form id="contactForm" class="contact-form text-left">
+                        <div id="formMessage"></div>
+                        
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit">
+                            <span id="submitText">Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submissions Viewer (Hidden by default) -->
+    <div id="submissionsViewer" class="submissions-viewer">
+        <div class="submissions-header">
+            <h3>Contact Submissions</h3>
+            <button class="close-viewer" onclick="toggleSubmissionsViewer()">&times;</button>
+        </div>
+        <div class="submissions-content" id="submissionsContent">
+            <p style="color: #6b7280; text-align: center; padding: 20px;">No submissions yet</p>
+        </div>
+    </div>
+
+    <!-- Submissions Toggle Button -->
+    <button class="submission-toggle" onclick="toggleSubmissionsViewer()" title="View Submissions">
+        📬
+    </button>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-black text-white">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm"> Hritik Gautam. Designed & Developed by Me.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
